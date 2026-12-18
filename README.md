@@ -2,8 +2,8 @@
 
 A simplified survey campaign builder. Configure a survey from **Content** and **Styling** tabs and see a **live mobile preview** that updates instantly, with no Save button.
 
-**Live demo:** YOUR-VERCEL-LINK
-**Repository:** YOUR-GITHUB-LINK
+**Live demo:** https://survey-campaign-builder-five.vercel.app/
+**Repository:** https://github.com/Sahill1122/survey-campaign-builder
 
 ## Features
 
